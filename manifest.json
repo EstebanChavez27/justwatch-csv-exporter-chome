@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "JustWatch a Letterboxd",
+  "version": "1.0",
+  "description": "Exporta listas de JustWatch a CSV compatible con Letterboxd.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png" 
+    }
+  },
+  "icons": {
+    "48": "icon.png"
+  }
+}
